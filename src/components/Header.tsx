@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { HOTLINE_NUMBERS, BRANDS, BODY_STYLES } from "@/data/cars";
 import { Search, X, ArrowRight, Phone } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
@@ -27,26 +28,26 @@ export default function Header({ onOpenFilter }: HeaderProps) {
       <header className="absolute top-0 left-0 w-full z-40 bg-gradient-to-b from-black/80 via-black/40 to-transparent py-4 px-4 sm:px-8">
         <div className="max-w-[1790px] mx-auto flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="flex flex-col">
-              <span className="text-2xl sm:text-3xl font-extrabold tracking-tighter text-white font-urbanist uppercase">
-                RIDE<span className="text-red-500 font-bold">MITRA</span>
-              </span>
-              <span className="text-[9px] tracking-[0.25em] text-[#999999] uppercase font-inter -mt-1 group-hover:text-white transition-colors">
-                A Big Boy Toyz Company
-              </span>
-            </div>
+          <Link href="/" className="inline-block w-40 sm:w-48 lg:w-56 group">
+            <Image
+              src="https://cars.co.in/images/logo-white.webp"
+              alt="Cars.co.in Logo"
+              width={220}
+              height={50}
+              priority
+              className="object-contain w-full h-auto"
+            />
           </Link>
 
           {/* Department Phone Numbers (Desktop) */}
-          <div className="hidden xl:flex items-center justify-end text-xs font-inter border-r border-[#444444] pr-6 mr-6">
+          <div className="hidden xl:flex items-center justify-end text-xs font-inter border-r border-[#DDDDDD]/40 pr-4 mr-4">
             {HOTLINE_NUMBERS.map((item, idx) => (
               <a
                 key={idx}
                 href={item.href}
-                className="text-[#DDDDDD] hover:text-white px-3 py-1 border-l border-[#444444] transition-colors whitespace-nowrap flex items-center gap-1.5"
+                className="text-[#DDDDDD] hover:text-white px-3 py-1 border-l border-[#DDDDDD]/40 transition-colors whitespace-nowrap"
               >
-                <span className="opacity-70">{item.label}:</span>
+                <span className="opacity-90">{item.label} - </span>
                 <span className="font-semibold text-white">{item.phone}</span>
               </a>
             ))}
