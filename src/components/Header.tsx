@@ -29,12 +29,12 @@ export default function Header({ onOpenFilter }: HeaderProps) {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full border-2 border-black flex items-center justify-center font-black text-black text-lg">
-                C
+              <div className="w-8 h-8 rounded-full border-2 border-black flex items-center justify-center font-black text-black text-lg bg-white/40 shadow-sm">
+                R
               </div>
               <div className="flex flex-col">
                 <span className="text-xl sm:text-2xl font-black tracking-tight text-black font-urbanist uppercase leading-none">
-                  cars.co.in
+                  Ride<span className="text-red-600 font-black">Mitra</span>
                 </span>
                 <span className="text-[7.5px] tracking-[0.18em] text-[#555555] uppercase font-inter font-bold mt-0.5">
                   POWERED BY BIG BOY TOYZ
@@ -105,11 +105,11 @@ export default function Header({ onOpenFilter }: HeaderProps) {
           <div className="flex items-center justify-between border-b border-white/10 pb-8 pt-4">
             <Link href="/" onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center font-black text-white text-xl">
-                C
+                R
               </div>
               <div className="flex flex-col">
                 <span className="text-2xl sm:text-3xl font-black tracking-tight text-white font-urbanist uppercase leading-none">
-                  cars.co.in
+                  Ride<span className="text-red-500">Mitra</span>
                 </span>
                 <span className="text-[9px] tracking-[0.2em] text-[#AAAAAA] uppercase font-inter font-bold mt-1">
                   POWERED BY BIG BOY TOYZ
@@ -191,13 +191,13 @@ export default function Header({ onOpenFilter }: HeaderProps) {
                 <div className="mt-8 pt-6 border-t border-white/10">
                   <span className="text-xs uppercase text-[#888888] tracking-widest block mb-3">Connect with us</span>
                   <a
-                    href="https://www.instagram.com/cars_co.in/"
+                    href="https://www.instagram.com/ridemitra/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-sm text-[#CCCCCC] hover:text-white hover:underline"
                   >
                     <InstagramIcon className="w-4 h-4 text-pink-500" />
-                    <span>@cars_co.in on Instagram</span>
+                    <span>@ridemitra on Instagram</span>
                   </a>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
 
           {/* Drawer Bottom Bar */}
           <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-[#777777]">
-            <p>© {new Date().getFullYear()} CARSCO INDIA LTD. POWERED BY BIG BOY TOYZ.</p>
+            <p>© {new Date().getFullYear()} RideMitra India Pvt Ltd. Powered by Big Boy Toyz.</p>
             <div className="flex items-center gap-6">
               <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
               <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms of Service</Link>
