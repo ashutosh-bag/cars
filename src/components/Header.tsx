@@ -30,7 +30,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
           {/* Logo */}
           <Link href="/" className="inline-block w-40 sm:w-48 lg:w-56 group">
             <Image
-              src="https://cars.co.in/images/logo-white.webp"
+              src="/images/logo-white.webp"
               alt="Cars.co.in Logo"
               width={220}
               height={50}

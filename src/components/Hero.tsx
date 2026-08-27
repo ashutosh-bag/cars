@@ -26,10 +26,10 @@ export default function Hero({ onOpenFilter }: HeroProps) {
       <div className="relative">
         {/* Banner Images */}
         <div className="h-full w-full">
-          {/* Desktop Banner Image from cars.co.in */}
+          {/* Desktop Banner Image */}
           <div className="hidden md:block relative w-full h-[85vh] min-h-[600px] max-h-[115vh]">
             <Image
-              src="https://cars.co.in/images/homepage/hp-banner-desktop.jpg"
+              src="/images/homepage/hp-banner-desktop.jpg"
               alt="Luxury Cars Banner"
               fill
               priority
@@ -38,10 +38,10 @@ export default function Hero({ onOpenFilter }: HeroProps) {
             />
           </div>
 
-          {/* Mobile Banner Image from cars.co.in */}
+          {/* Mobile Banner Image */}
           <div className="block md:hidden relative w-full h-[78vh] min-h-[520px]">
             <Image
-              src="https://cars.co.in/images/homepage/hp-banner-mobile.jpg"
+              src="/images/homepage/hp-banner-mobile.jpg"
               alt="Luxury Cars Mobile Banner"
               fill
               priority
@@ -66,7 +66,7 @@ export default function Hero({ onOpenFilter }: HeroProps) {
               <div className="flex items-center flex-1">
                 <span className="shrink-0 mr-3">
                   <Image
-                    src="https://cars.co.in/images/search-icon.webp"
+                    src="/images/search-icon.webp"
                     alt="Search"
                     width={22}
                     height={22}
@@ -91,7 +91,7 @@ export default function Hero({ onOpenFilter }: HeroProps) {
                     className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full hover:bg-black group transition-all duration-300 cursor-pointer"
                   >
                     <Image
-                      src="https://cars.co.in/images/filter-icon-black.webp"
+                      src="/images/filter-icon-black.webp"
                       alt="Filter"
                       width={24}
                       height={24}
@@ -160,7 +160,7 @@ export default function Hero({ onOpenFilter }: HeroProps) {
                     className="w-14 h-14 bg-black flex items-center justify-center rounded-full transition-all hover:bg-[#333333] shrink-0"
                   >
                     <Image
-                      src="https://cars.co.in/images/filter-icon-black.webp"
+                      src="/images/filter-icon-black.webp"
                       alt="Filter"
                       width={22}
                       height={22}

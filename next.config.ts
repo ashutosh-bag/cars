@@ -5,11 +5,15 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "cdn.bigboytoyz.com",
+        hostname: "cars.co.in",
       },
       {
         protocol: "https",
-        hostname: "ridemitra.com",
+        hostname: "*.cars.co.in",
+      },
+      {
+        protocol: "https",
+        hostname: "cdn.bigboytoyz.com",
       },
       {
         protocol: "https",
