@@ -26,7 +26,7 @@ export default function VideoTestimonials() {
     <section className="bg-[#0D0D0D] text-white py-20 sm:py-28 px-4 sm:px-8 overflow-hidden">
       <div className="max-w-[1790px] mx-auto">
         {/* Section Header */}
-        <div className="text-center max-w-4xl mx-auto">
+        <div data-aos="fade-up" data-aos-duration="600" className="text-center max-w-4xl mx-auto">
           <div className="inline-block bg-[#202020] px-6 py-2 text-[#AEAEAE] text-xs sm:text-sm uppercase tracking-widest rounded-full mb-6 font-semibold">
             Testimonials
           </div>
@@ -36,7 +36,11 @@ export default function VideoTestimonials() {
           </h2>
 
           {/* 5-Star Reviews Bar */}
-          <div className="hidden lg:flex items-center justify-between max-w-3xl mx-auto mt-10 p-2 pl-8 rounded-full border border-zinc-700 bg-zinc-900/60 backdrop-blur-md">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="100"
+            className="hidden lg:flex items-center justify-between max-w-3xl mx-auto mt-10 p-2 pl-8 rounded-full border border-zinc-700 bg-zinc-900/60 backdrop-blur-md"
+          >
             <div className="flex items-center gap-3">
               <div className="flex items-center text-amber-400">
                 {[...Array(5)].map((_, i) => (
@@ -58,7 +62,7 @@ export default function VideoTestimonials() {
         </div>
 
         {/* Video Slider */}
-        <div className="mt-14 relative">
+        <div data-aos="fade-up" data-aos-delay="150" className="mt-14 relative">
           {/* Desktop Arrow Controls */}
           <div className="flex items-center justify-end gap-3 mb-6">
             <button

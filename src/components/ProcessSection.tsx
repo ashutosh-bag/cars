@@ -41,7 +41,7 @@ export default function ProcessSection() {
         {/* Main Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left: Video Showcase Card */}
-          <div className="lg:col-span-5 relative">
+          <div data-aos="fade-right" data-aos-duration="700" className="lg:col-span-5 relative">
             <div className="relative aspect-[4/5] rounded-3xl overflow-hidden border border-zinc-800 shadow-2xl group">
               <Image
                 src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?q=80&w=1200&auto=format&fit=crop"
@@ -74,7 +74,7 @@ export default function ProcessSection() {
           </div>
 
           {/* Right: Section Info & 4 Steps */}
-          <div className="lg:col-span-7">
+          <div data-aos="fade-left" data-aos-duration="700" className="lg:col-span-7">
             <div className="inline-block bg-[#202020] px-6 py-2 text-[#AEAEAE] text-xs sm:text-sm uppercase tracking-widest rounded-full mb-6 font-semibold">
               The Process
             </div>
@@ -95,6 +95,8 @@ export default function ProcessSection() {
                 return (
                   <div
                     key={idx}
+                    data-aos="fade-up"
+                    data-aos-delay={idx * 80}
                     className="p-5 rounded-2xl bg-zinc-900/50 hover:bg-zinc-900 border border-zinc-800/80 hover:border-zinc-700 transition-all duration-300 flex items-start gap-5 group"
                   >
                     <span className="text-2xl sm:text-3xl font-extrabold text-zinc-600 group-hover:text-red-500 transition-colors font-inter">
@@ -119,7 +121,11 @@ export default function ProcessSection() {
         </div>
 
         {/* Sold Count Highlight Banner */}
-        <div className="mt-16 bg-[#191970] rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-2xl border border-blue-900/50">
+        <div
+          data-aos="fade-up"
+          data-aos-duration="600"
+          className="mt-16 bg-[#191970] rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-2xl border border-blue-900/50"
+        >
           <div className="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
             <div className="w-16 h-16 rounded-full bg-white/10 flex items-center justify-center shrink-0">
               <Check className="w-8 h-8 text-emerald-400" />

@@ -58,7 +58,7 @@ export default function EvaluationSection() {
     <section className="bg-white text-black py-20 sm:py-28 px-4 sm:px-8 overflow-hidden">
       <div className="max-w-[1790px] mx-auto">
         {/* Section Title & Description */}
-        <div className="max-w-4xl">
+        <div data-aos="fade-up" data-aos-duration="600" className="max-w-4xl">
           <div className="inline-block bg-zinc-100 px-5 py-1.5 text-zinc-600 text-xs sm:text-sm uppercase tracking-widest rounded-full mb-4 font-semibold">
             Sell With Confidence
           </div>
@@ -72,7 +72,7 @@ export default function EvaluationSection() {
         </div>
 
         {/* 4 USPs with Red Badges */}
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 border-y border-zinc-200 py-8">
+        <div data-aos="fade-up" data-aos-delay="100" className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 border-y border-zinc-200 py-8">
           {usps.map((usp, idx) => (
             <div key={idx} className="flex items-center gap-3 p-3">
               <div className="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center shrink-0">
@@ -86,7 +86,7 @@ export default function EvaluationSection() {
         </div>
 
         {/* Form & Testimonial Quote Side-by-Side */}
-        <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div data-aos="fade-up" data-aos-delay="150" className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left / Top: Interactive Evaluation Form */}
           <div className="lg:col-span-7 bg-[#F4F4F4] rounded-3xl p-6 sm:p-10 border border-zinc-200 shadow-xl">
             <h3 className="text-2xl sm:text-3xl font-extrabold text-black tracking-tight font-urbanist">

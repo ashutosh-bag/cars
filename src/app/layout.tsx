@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Urbanist, Inter } from "next/font/google";
 import "./globals.css";
+import AosProvider from "@/components/AosProvider";
 
 const urbanist = Urbanist({
   subsets: ["latin"],
@@ -33,7 +34,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${urbanist.variable} ${inter.variable} scroll-smooth`}>
       <body className="antialiased font-urbanist bg-[#0D0D0D] text-white min-h-screen selection:bg-white selection:text-black">
-        {children}
+        <AosProvider>{children}</AosProvider>
       </body>
     </html>
   );
