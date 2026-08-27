@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
-        hostname: "cars.co.in",
+        hostname: "ridemitra.com",
       },
       {
         protocol: "https",

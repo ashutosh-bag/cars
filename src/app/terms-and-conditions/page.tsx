@@ -12,11 +12,11 @@ export default function TermsPage() {
         <h1 className="text-4xl font-extrabold mb-8 font-urbanist">Terms & Conditions</h1>
         <div className="space-y-6 text-zinc-400 text-sm leading-relaxed">
           <p>
-            Welcome to Cars.co.in. By accessing or using our platform, you agree to comply with and be bound by the following terms and conditions of use.
+            Welcome to RideMitra. By accessing or using our platform, you agree to comply with and be bound by the following terms and conditions of use.
           </p>
           <h2 className="text-xl font-bold text-white font-urbanist">Vehicle Listings & Descriptions</h2>
           <p>
-            All luxury vehicles listed on Cars.co.in undergo 151+ checkpoint verification. While we strive to provide complete accuracy, vehicle availability and specs are subject to final physical inspection and confirmation.
+            All luxury vehicles listed on RideMitra undergo 151+ checkpoint verification. While we strive to provide complete accuracy, vehicle availability and specs are subject to final physical inspection and confirmation.
           </p>
         </div>
       </div>

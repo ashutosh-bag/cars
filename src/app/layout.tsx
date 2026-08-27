@@ -17,9 +17,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Over 180+ Premium Brands & Used Exotic Cars in Inventory | Cars.co.in",
+  title: "Over 180+ Premium Brands & Used Exotic Cars in Inventory | RideMitra",
   description:
-    "Buy best Pre-owned imported cars from Big Boy Toyz & Cars.co.in. We offer an unrivalled selection of top end used luxury vehicles for sale. Choose from 150+ models of luxury.",
+    "Buy best Pre-owned imported cars from Big Boy Toyz & RideMitra. We offer an unrivalled selection of top end used luxury vehicles for sale. Choose from 150+ models of luxury.",
   icons: {
     icon: "/favicon.ico",
   },

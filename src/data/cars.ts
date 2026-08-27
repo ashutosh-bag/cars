@@ -43,7 +43,7 @@ export const HOTLINE_NUMBERS = [
   { label: "Car Detailing", phone: "89999 99627", href: "tel:+918999999627" },
   { label: "Servicing", phone: "89999 99264", href: "tel:+918999999264" },
   { label: "Modification & Upgrade", phone: "89999 99627", href: "tel:+918999999627" },
-  { label: "CARS.CO.IN", phone: "9999 9999 08", href: "tel:+919999999908" },
+  { label: "RideMitra", phone: "9999 9999 08", href: "tel:+919999999908" },
 ];
 
 export const CARS_DATA: Car[] = [
@@ -361,7 +361,7 @@ export const VIDEO_TESTIMONIALS = [
     client: "Mr. Pranav Mehra",
     car: "Nissan X-Trail",
     thumbnail: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=600&auto=format&fit=crop",
-    quote: "Unbeatable pricing and great financing support. Cars.co.in made luxury accessible.",
+    quote: "Unbeatable pricing and great financing support. RideMitra made luxury accessible.",
   },
   {
     id: "5",
@@ -385,7 +385,7 @@ export const WRITTEN_REVIEWS = [
     author: "Kunal Sharma",
     title: "Best price for my car with zero hassle",
     car: "BMW 5 Series Owner",
-    text: "After struggling to get a decent offer on other platforms, Harsh from Cars.co.in stepped in. He handled the sale with relentless dedication, treating my car as if it were his own and securing a great price. Thank you, Harsh and Team Cars.co.in, for making this so seamless!",
+    text: "After struggling to get a decent offer on other platforms, Harsh from RideMitra stepped in. He handled the sale with relentless dedication, treating my car as if it were his own and securing a great price. Thank you, Harsh and Team RideMitra, for making this so seamless!",
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop",
     thumb: "https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=600&auto=format&fit=crop",
   },
@@ -403,7 +403,7 @@ export const WRITTEN_REVIEWS = [
     author: "Uday Raj Sawhney",
     title: "Extremely helpful customer service",
     car: "Mercedes-Benz GLE Owner",
-    text: "Extremely helpful customer service. Big thanks to the entire team at Cars.co.in for making the experience effortless from the first call to the final handover. Best valuation received in Delhi NCR!",
+    text: "Extremely helpful customer service. Big thanks to the entire team at RideMitra for making the experience effortless from the first call to the final handover. Best valuation received in Delhi NCR!",
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
     thumb: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=600&auto=format&fit=crop",
   }

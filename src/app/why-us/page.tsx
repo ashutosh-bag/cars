@@ -37,10 +37,10 @@ export default function WhyUsPage() {
       <div className="pt-32 pb-24 max-w-[1790px] mx-auto px-4 sm:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-block bg-[#202020] px-5 py-2 text-[#AEAEAE] text-xs uppercase tracking-widest rounded-full mb-4 font-semibold">
-            The Cars.co.in Standard
+            The RideMitra Standard
           </div>
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white font-urbanist">
-            Why Choose Cars.co.in?
+            Why Choose RideMitra?
           </h1>
           <p className="mt-4 text-base sm:text-xl text-zinc-400 font-light">
             We are redefining how pre-owned luxury vehicles are bought and sold across India with uncompromising standards.

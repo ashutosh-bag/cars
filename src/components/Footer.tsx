@@ -33,11 +33,11 @@ export default function Footer() {
             <div>
               <Link href="/" className="inline-block">
                 <span className="text-3xl sm:text-4xl font-extrabold tracking-tighter text-white font-urbanist uppercase">
-                  CARS<span className="text-red-500 font-bold">.</span>CO<span className="text-red-500 font-bold">.</span>IN
+                  RIDE<span className="text-red-500 font-bold">MITRA</span>
                 </span>
               </Link>
               <p className="mt-4 text-sm sm:text-base text-zinc-400 font-light max-w-sm leading-relaxed">
-                As a Big Boy Toyz company, Cars.co.in is dedicated to making luxury vehicles accessible and affordable for all.
+                As a Big Boy Toyz company, RideMitra is dedicated to making luxury vehicles accessible and affordable for all.
               </p>
 
               <div className="mt-6 inline-flex items-center gap-3 px-4 py-2 rounded-xl bg-zinc-900 border border-zinc-800">
@@ -49,10 +49,10 @@ export default function Footer() {
             {/* Social Links */}
             <div className="mt-8 flex items-center gap-3">
               {[
-                { name: "Instagram", href: "https://www.instagram.com/cars_co.in/", icon: InstagramIcon },
+                { name: "Instagram", href: "https://www.instagram.com/ridemitra/", icon: InstagramIcon },
                 { name: "Facebook", href: "https://www.facebook.com/p/Carscoin-100086585028640/", icon: FacebookIcon },
                 { name: "LinkedIn", href: "https://www.linkedin.com/company/86441556/", icon: LinkedinIcon },
-                { name: "Twitter", href: "https://x.com/cars_co_in", icon: TwitterIcon },
+                { name: "Twitter", href: "https://x.com/ridemitra", icon: TwitterIcon },
               ].map((item, idx) => {
                 const Icon = item.icon;
                 return (
@@ -71,10 +71,10 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Desktop Column 2: Cars.co.in World */}
+          {/* Desktop Column 2: RideMitra World */}
           <div className="hidden lg:block lg:col-span-2 border-l border-zinc-800 pl-8">
             <h4 className="text-lg font-bold uppercase tracking-wider text-white mb-6 font-urbanist">
-              Cars.co.in World
+              RideMitra World
             </h4>
             <ul className="space-y-3 text-sm text-zinc-400 font-inter">
               {navLinks.map((link, idx) => (
@@ -137,7 +137,7 @@ export default function Footer() {
                 onClick={() => toggleAccordion("world")}
                 className="w-full p-4 flex items-center justify-between font-bold text-left"
               >
-                <span>Cars.co.in World</span>
+                <span>RideMitra World</span>
                 <ChevronDown
                   className={`w-5 h-5 transition-transform duration-300 ${
                     openAccordion === "world" ? "rotate-180" : ""
@@ -221,7 +221,7 @@ export default function Footer() {
 
         {/* Legal & Copyright Bottom Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-500 font-inter text-center md:text-left">
-          <p>© {new Date().getFullYear()} CARSCO INDIA LTD. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} RideMitra India Ltd. All Rights Reserved.</p>
           <div className="flex items-center gap-6">
             <Link href="/privacy-policy" className="hover:text-zinc-300 transition-colors">
               Privacy Policy

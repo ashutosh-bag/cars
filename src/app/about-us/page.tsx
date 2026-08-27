@@ -15,13 +15,13 @@ export default function AboutUsPage() {
       <div className="pt-32 pb-24 max-w-[1790px] mx-auto px-4 sm:px-8">
         <div className="text-center max-w-4xl mx-auto mb-16">
           <div className="inline-block bg-[#202020] px-5 py-2 text-[#AEAEAE] text-xs uppercase tracking-widest rounded-full mb-4 font-semibold">
-            About Cars.co.in
+            About RideMitra
           </div>
           <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white font-urbanist">
             Democratizing Luxury Mobility in India
           </h1>
           <p className="mt-4 text-base sm:text-xl text-zinc-400 font-light">
-            A specialized venture by Big Boy Toyz, CARSCO INDIA LTD is on a mission to make owning and selling premium exotic automobiles as seamless and transparent as modern commerce.
+            A specialized venture by Big Boy Toyz, RideMitra India Ltd is on a mission to make owning and selling premium exotic automobiles as seamless and transparent as modern commerce.
           </p>
         </div>
 

@@ -69,7 +69,7 @@ export default function CarDetailPage({
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Cars.co.in, I am interested in booking / inquiring about the ${car.title} (ID: ${car.id}) priced at ${car.price}. Please connect me with the specialist.`
+    `Hello RideMitra, I am interested in booking / inquiring about the ${car.title} (ID: ${car.id}) priced at ${car.price}. Please connect me with the specialist.`
   );
 
   return (
@@ -261,7 +261,7 @@ export default function CarDetailPage({
                   className="col-span-2 py-3.5 bg-black hover:bg-[#191970] text-white border border-zinc-700 rounded-xl font-bold text-sm flex items-center justify-center gap-2 transition-all"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>Call Cars.Co.In</span>
+                  <span>Call RideMitra</span>
                 </a>
 
                 <a

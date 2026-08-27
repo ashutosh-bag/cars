@@ -30,7 +30,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
           <Link href="/" className="flex items-center gap-2 group">
             <div className="flex flex-col">
               <span className="text-2xl sm:text-3xl font-extrabold tracking-tighter text-white font-urbanist uppercase">
-                CARS<span className="text-red-500 font-bold">.</span>CO<span className="text-red-500 font-bold">.</span>IN
+                RIDE<span className="text-red-500 font-bold">MITRA</span>
               </span>
               <span className="text-[9px] tracking-[0.25em] text-[#999999] uppercase font-inter -mt-1 group-hover:text-white transition-colors">
                 A Big Boy Toyz Company
@@ -112,7 +112,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
           <div className="flex items-center justify-between border-b border-white/10 pb-8 pt-4">
             <Link href="/" onClick={() => setIsMenuOpen(false)} className="flex flex-col">
               <span className="text-3xl sm:text-4xl font-black tracking-tight text-white font-urbanist">
-                CARS<span className="text-red-500">.</span>CO<span className="text-red-500">.</span>IN
+                RIDE<span className="text-red-500">MITRA</span>
               </span>
               <span className="text-xs tracking-widest text-[#888888] uppercase">Luxury Automotive Collective</span>
             </Link>
@@ -191,13 +191,13 @@ export default function Header({ onOpenFilter }: HeaderProps) {
                 <div className="mt-8 pt-6 border-t border-white/10">
                   <span className="text-xs uppercase text-[#888888] tracking-widest block mb-3">Connect with us</span>
                   <a
-                    href="https://www.instagram.com/cars_co.in/"
+                    href="https://www.instagram.com/ridemitra/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-sm text-[#CCCCCC] hover:text-white hover:underline"
                   >
                     <InstagramIcon className="w-4 h-4 text-pink-500" />
-                    <span>@cars_co.in on Instagram</span>
+                    <span>@ridemitra on Instagram</span>
                   </a>
                 </div>
               </div>
@@ -206,7 +206,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
 
           {/* Drawer Bottom Bar */}
           <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-[#777777]">
-            <p>© {new Date().getFullYear()} CARSCO INDIA LTD. As a Big Boy Toyz company.</p>
+            <p>© {new Date().getFullYear()} RideMitra India Ltd. As a Big Boy Toyz company.</p>
             <div className="flex items-center gap-6">
               <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
               <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms of Service</Link>

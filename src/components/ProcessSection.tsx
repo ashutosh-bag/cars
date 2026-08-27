@@ -81,7 +81,7 @@ export default function ProcessSection() {
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-light tracking-tight leading-tight font-urbanist">
               Selling your luxury car for the best price? <br />
-              <b className="font-extrabold text-white">List your car @ Cars.co.in</b>
+              <b className="font-extrabold text-white">List your car @ RideMitra</b>
             </h2>
 
             <p className="mt-4 text-base sm:text-xl text-zinc-400 font-light max-w-2xl">
@@ -148,7 +148,7 @@ export default function ProcessSection() {
       {isVideoModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4">
           <div className="bg-zinc-900 p-6 rounded-3xl max-w-2xl w-full text-center border border-zinc-700">
-            <h3 className="text-2xl font-bold mb-4">Cars.co.in Selling Process Video</h3>
+            <h3 className="text-2xl font-bold mb-4">RideMitra Selling Process Video</h3>
             <p className="text-zinc-400 mb-6 text-sm">
               Our specialists inspect your car on-site, verify 151 checkpoints, generate an instant valuation, and execute secure RTGS payment within minutes.
             </p>

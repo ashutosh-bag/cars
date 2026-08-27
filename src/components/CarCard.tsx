@@ -40,7 +40,7 @@ export default function CarCard({ car }: CarCardProps) {
   };
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Cars.co.in, I am interested in inquiring about the ${car.title} (${car.registrationYear}) listed at ${car.price}. Please share more details.`
+    `Hello RideMitra, I am interested in inquiring about the ${car.title} (${car.registrationYear}) listed at ${car.price}. Please share more details.`
   );
 
   return (
@@ -161,7 +161,7 @@ export default function CarCard({ car }: CarCardProps) {
             className="flex-1 bg-black hover:bg-[#191970] text-white py-3 px-4 rounded-lg font-semibold text-sm flex items-center justify-center gap-2 transition-all duration-300 group/btn"
           >
             <Phone className="w-4 h-4 group-hover/btn:scale-110 transition-transform" />
-            <span>Call Cars.Co.In</span>
+            <span>Call RideMitra</span>
           </a>
 
           <a

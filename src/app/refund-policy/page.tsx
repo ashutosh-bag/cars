@@ -12,7 +12,7 @@ export default function RefundPolicyPage() {
         <h1 className="text-4xl font-extrabold mb-8 font-urbanist">Refund & Booking Policy</h1>
         <div className="space-y-6 text-zinc-400 text-sm leading-relaxed">
           <p>
-            At Cars.co.in, we ensure complete confidence when booking or buying pre-owned luxury vehicles.
+            At RideMitra, we ensure complete confidence when booking or buying pre-owned luxury vehicles.
           </p>
           <h2 className="text-xl font-bold text-white font-urbanist">Token Booking Amounts</h2>
           <p>

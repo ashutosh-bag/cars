@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
         <h1 className="text-4xl font-extrabold mb-8 font-urbanist">Privacy Policy</h1>
         <div className="space-y-6 text-zinc-400 text-sm leading-relaxed">
           <p>
-            At CARSCO INDIA LTD (Cars.co.in), accessible from https://cars.co.in, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by Cars.co.in and how we use it.
+            At RideMitra India Ltd (RideMitra), accessible from https://ridemitra.com, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by RideMitra and how we use it.
           </p>
           <h2 className="text-xl font-bold text-white font-urbanist">Information We Collect</h2>
           <p>

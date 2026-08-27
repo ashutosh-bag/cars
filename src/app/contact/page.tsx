@@ -31,7 +31,7 @@ export default function ContactPage() {
             Get In Touch
           </div>
           <h1 className="text-4xl sm:text-6xl font-black tracking-tight text-white font-urbanist">
-            Contact Cars.co.in
+            Contact RideMitra
           </h1>
           <p className="mt-4 text-base sm:text-xl text-zinc-400 font-light">
             Connect directly with our dedicated department executives for buying, selling, detailing, and servicing inquiries.
@@ -70,7 +70,7 @@ export default function ContactPage() {
             <div className="pt-6 border-t border-zinc-800 space-y-3 text-sm text-zinc-400 font-inter">
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-red-500 shrink-0" />
-                <span>support@cars.co.in</span>
+                <span>support@ridemitra.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="w-5 h-5 text-red-500 shrink-0" />
