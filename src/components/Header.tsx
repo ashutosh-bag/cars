@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { HOTLINE_NUMBERS, BRANDS, BODY_STYLES } from "@/data/cars";
 import { Search, X, ArrowRight, Phone } from "lucide-react";
 import { InstagramIcon } from "./SocialIcons";
@@ -25,68 +24,61 @@ export default function Header({ onOpenFilter }: HeaderProps) {
 
   return (
     <>
-      <header className="absolute top-0 left-0 w-full z-40 bg-gradient-to-b from-black/80 via-black/40 to-transparent py-4 px-4 sm:px-8">
+      <header className="absolute top-0 left-0 w-full z-40 bg-transparent py-4 px-4 sm:px-8">
         <div className="max-w-[1790px] mx-auto flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="inline-block w-40 sm:w-48 lg:w-56 group">
-            <Image
-              src="/images/logo-white.webp"
-              alt="Cars.co.in Logo"
-              width={220}
-              height={50}
-              priority
-              className="object-contain w-full h-auto"
-            />
+          <Link href="/" className="flex items-center gap-2.5 group">
+            <div className="flex items-center gap-2">
+              <div className="w-8 h-8 rounded-full border-2 border-black flex items-center justify-center font-black text-black text-lg">
+                C
+              </div>
+              <div className="flex flex-col">
+                <span className="text-xl sm:text-2xl font-black tracking-tight text-black font-urbanist uppercase leading-none">
+                  cars.co.in
+                </span>
+                <span className="text-[7.5px] tracking-[0.18em] text-[#555555] uppercase font-inter font-bold mt-0.5">
+                  POWERED BY BIG BOY TOYZ
+                </span>
+              </div>
+            </div>
           </Link>
 
-          {/* Department Phone Numbers (Desktop) */}
-          <div className="hidden xl:flex items-center justify-end text-xs font-inter border-r border-[#DDDDDD]/40 pr-4 mr-4">
+          {/* Department Phone Numbers (Desktop - Dark styling matching original) */}
+          <div className="hidden xl:flex items-center justify-end text-[11.5px] font-inter text-[#333333]">
             {HOTLINE_NUMBERS.map((item, idx) => (
               <a
                 key={idx}
                 href={item.href}
-                className="text-[#DDDDDD] hover:text-white px-3 py-1 border-l border-[#DDDDDD]/40 transition-colors whitespace-nowrap"
+                className="hover:text-black px-2.5 py-0.5 border-r border-[#999999]/40 last:border-r-0 transition-colors whitespace-nowrap"
               >
-                <span className="opacity-90">{item.label} - </span>
-                <span className="font-semibold text-white">{item.phone}</span>
+                <span className="font-normal text-[#444444]">{item.label} - </span>
+                <span className="font-semibold text-black">{item.phone}</span>
               </a>
             ))}
           </div>
 
-          {/* Right Action Icons (Search, Filter, Hamburger) */}
+          {/* Right Action Icons (Mobile Search & Hamburger) */}
           <div className="flex items-center gap-3">
             {/* Mobile Search Button */}
             <button
               type="button"
               aria-label="Search"
               onClick={() => setIsMobileSearchOpen(true)}
-              className="md:hidden w-10 h-10 rounded-full border border-[#4B4B4B] bg-[#1D1A1B]/80 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all"
+              className="md:hidden w-10 h-10 rounded-full border border-black/20 bg-white/80 flex items-center justify-center text-black hover:bg-black hover:text-white transition-all shadow-sm"
             >
               <Search className="w-4 h-4" />
             </button>
 
-            {/* Filter Trigger Button for desktop */}
-            {onOpenFilter && (
-              <button
-                type="button"
-                onClick={onOpenFilter}
-                className="hidden md:flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-black/40 text-white text-xs uppercase tracking-wider hover:bg-white hover:text-black transition-all"
-              >
-                <Search className="w-3.5 h-3.5" />
-                <span>Filters</span>
-              </button>
-            )}
-
-            {/* Hamburger Menu Icon */}
+            {/* Hamburger Menu Icon (Black bars matching original) */}
             <button
               type="button"
               aria-label="Toggle Menu"
               onClick={() => setIsMenuOpen(true)}
-              className="group w-11 h-11 rounded-full border border-[#4B4B4B] bg-[#1D1A1B] md:bg-transparent md:border-0 flex flex-col justify-center items-center gap-1.5 cursor-pointer hover:bg-white md:hover:bg-transparent transition-all p-2"
+              className="group w-10 h-10 flex flex-col justify-center items-end gap-1.5 cursor-pointer p-1"
             >
-              <span className="bg-white group-hover:bg-black md:group-hover:bg-white w-6 h-[2px] transition-all rounded-full" />
-              <span className="bg-white group-hover:bg-black md:group-hover:bg-white w-4 self-end group-hover:w-6 md:group-hover:w-6 h-[2px] transition-all rounded-full" />
-              <span className="bg-white group-hover:bg-black md:group-hover:bg-white w-6 h-[2px] transition-all rounded-full" />
+              <span className="bg-black w-6 h-[1.8px] transition-all rounded-full group-hover:w-7" />
+              <span className="bg-black w-4 h-[1.8px] transition-all rounded-full group-hover:w-7" />
+              <span className="bg-black w-6 h-[1.8px] transition-all rounded-full group-hover:w-7" />
             </button>
           </div>
         </div>
@@ -111,11 +103,18 @@ export default function Header({ onOpenFilter }: HeaderProps) {
 
           {/* Top Logo & Call Hotline */}
           <div className="flex items-center justify-between border-b border-white/10 pb-8 pt-4">
-            <Link href="/" onClick={() => setIsMenuOpen(false)} className="flex flex-col">
-              <span className="text-3xl sm:text-4xl font-black tracking-tight text-white font-urbanist">
-                RIDE<span className="text-red-500">MITRA</span>
-              </span>
-              <span className="text-xs tracking-widest text-[#888888] uppercase">Luxury Automotive Collective</span>
+            <Link href="/" onClick={() => setIsMenuOpen(false)} className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-full border-2 border-white flex items-center justify-center font-black text-white text-xl">
+                C
+              </div>
+              <div className="flex flex-col">
+                <span className="text-2xl sm:text-3xl font-black tracking-tight text-white font-urbanist uppercase leading-none">
+                  cars.co.in
+                </span>
+                <span className="text-[9px] tracking-[0.2em] text-[#AAAAAA] uppercase font-inter font-bold mt-1">
+                  POWERED BY BIG BOY TOYZ
+                </span>
+              </div>
             </Link>
             <a
               href="tel:+919999999908"
@@ -192,13 +191,13 @@ export default function Header({ onOpenFilter }: HeaderProps) {
                 <div className="mt-8 pt-6 border-t border-white/10">
                   <span className="text-xs uppercase text-[#888888] tracking-widest block mb-3">Connect with us</span>
                   <a
-                    href="https://www.instagram.com/ridemitra/"
+                    href="https://www.instagram.com/cars_co.in/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 text-sm text-[#CCCCCC] hover:text-white hover:underline"
                   >
                     <InstagramIcon className="w-4 h-4 text-pink-500" />
-                    <span>@ridemitra on Instagram</span>
+                    <span>@cars_co.in on Instagram</span>
                   </a>
                 </div>
               </div>
@@ -207,7 +206,7 @@ export default function Header({ onOpenFilter }: HeaderProps) {
 
           {/* Drawer Bottom Bar */}
           <div className="border-t border-white/10 pt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-[#777777]">
-            <p>© {new Date().getFullYear()} RideMitra India Ltd. As a Big Boy Toyz company.</p>
+            <p>© {new Date().getFullYear()} CARSCO INDIA LTD. POWERED BY BIG BOY TOYZ.</p>
             <div className="flex items-center gap-6">
               <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
               <Link href="/terms-and-conditions" className="hover:text-white transition-colors">Terms of Service</Link>
